@@ -119,3 +119,7 @@ These limitations apply to the saved results and to reuse of this experimental c
 ## Data source
 
 The study uses data derived from [NCBI GEO GSE21510](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE21510) on the GPL570 platform. The supplied study CSV is a processed input; downloading the GEO series alone does not reconstruct its exact filtering and labels. See the data instructions for the expected schema and checksum.
+
+## License
+
+The code in this repository is licensed under the [MIT License](LICENSE). See the Data source section for information about the study data.
